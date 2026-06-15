@@ -43,6 +43,7 @@ fg=red
 -
 POST insert()
 GET searchByName()
+GET findById()
 GET searchAll()
 PUT update()
 DELETE delete()</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1090</x><y>200</y><w>70</w><h>330</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
